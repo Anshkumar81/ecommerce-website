@@ -1,0 +1,22 @@
+export const products = [
+  { id: 1, title: "Leather Jacket", price: 2999, img: "https://picsum.photos/seed/1/600" },
+  { id: 2, title: "Sports Shoes", price: 1499, img: "https://picsum.photos/seed/2/600" },
+  { id: 3, title: "Smart Watch", price: 1999, img: "https://picsum.photos/seed/3/600" },
+  { id: 4, title: "Bag Pack", price: 999, img: "https://picsum.photos/seed/4/600" },
+  { id: 5, title: "Bluetooth Earbuds", price: 899, img: "https://picsum.photos/seed/5/600" },
+  { id: 6, title: "Gaming Mouse", price: 699, img: "https://picsum.photos/seed/6/600" },
+  { id: 7, title: "Keyboard", price: 799, img: "https://picsum.photos/seed/7/600" },
+  { id: 8, title: "Sunglasses", price: 499, img: "https://picsum.photos/seed/8/600" },
+  { id: 9, title: "T-Shirt", price: 399, img: "https://picsum.photos/seed/9/600" },
+  { id: 10, title: "Jeans", price: 1099, img: "https://picsum.photos/seed/10/600" },
+  { id: 11, title: "Hoodie", price: 1299, img: "https://picsum.photos/seed/11/600" },
+  { id: 12, title: "Perfume", price: 599, img: "https://picsum.photos/seed/12/600" },
+  { id: 13, title: "Laptop Stand", price: 799, img: "https://picsum.photos/seed/13/600" },
+  { id: 14, title: "Water Bottle", price: 299, img: "https://picsum.photos/seed/14/600" },
+  { id: 15, title: "Cap", price: 249, img: "https://picsum.photos/seed/15/600" },
+  { id: 16, title: "Wallet", price: 399, img: "https://picsum.photos/seed/16/600" },
+  { id: 17, title: "Formal Shirt", price: 899, img: "https://picsum.photos/seed/17/600" },
+  { id: 18, title: "Casual Shoes", price: 1299, img: "https://picsum.photos/seed/18/600" },
+  { id: 19, title: "Bluetooth Speaker", price: 1499, img: "https://picsum.photos/seed/19/600" },
+  { id: 20, title: "Power Bank", price: 999, img: "https://picsum.photos/seed/20/600" }
+];
